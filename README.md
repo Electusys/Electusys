@@ -20,10 +20,13 @@
 
 ## Projeler
 
+- **[AcadGuard AI](https://github.com/Electusys/acadguard-ai)**: Akademik metinlerde yapay zeka kaynaklı içerik üretimini, üslup tutarsızlıklarını (AI stylometry) ve görünmez Unicode filigranlarını tespit eden, DergiPark benzerlik analizi sunan Django tabanlı akademik özgünlük denetim platformu.
+- **[Spolify - Müzik Çalma Listesi Yöneticisi](https://github.com/Electusys/MuzikCalmaListesi)**: Özel Çift Yönlü Bağlı Liste (Doubly Linked List) veri yapısı mimarisi üzerine inşa edilmiş, araya parça ekleme, sıralama değiştirme ve yerel MP3 oynatma özelliklerine sahip C# masaüstü uygulaması.
+- **[Grade Analyzer](https://github.com/Electusys/GRADE-ANALYZER)**: Öğrenci kod ödevlerini otomatik değerlendiren, AST (Abstract Syntax Tree) tabanlı intihal/benzerlik tespiti ve kümeleme rubrikleri ile analiz sunan Python ve Streamlit tabanlı akademik değerlendirme aracı.
 - **[Apartman Yönetim Sistemi](https://github.com/Electusys/apartman-yonetim-paneli)**: OOP mimarisiyle oluşturulmuş, MySQL veritabanı entegrasyonuna sahip ve Ubuntu Linux sunucusu üzerinde barındırılan C# masaüstü uygulaması.
 - **[EcoPulse - COP31 Hackathonu](https://github.com/Electusys/EcoPulse)**: Endüstriyel üretim hatlarındaki enerji kaybını ve atık ısıyı tespit eden, bakımı optimize etmek için finansal maliyetleri ve CO2 emisyonlarını hesaplayan gerçek zamanlı izleme sistemi.
 - **[Kişisel Finans Takipçisi](https://github.com/Electusys/Personal-Finance-Tracker)**: Modüler kod yapısına ve JSON depolamaya sahip, gelir ve giderleri takip etmeye yarayan Python CLI uygulaması.
-- **[Yapılacaklar Listesi](https://github.com/Electusys/python-todo-list)**: Günlük görevleri eklemek, listelemek ve takip etmek için temiz ve yapılandırılmış bir kod tabanıyla geliştirilmiş Python görev yönetim uygulaması.
+- **[Yapılacaklar Listesi](https://github.com/Electusys/python-todo-list)**: Günlük görevleri grafiksel kullanıcı arayüzü (GUI) üzerinden eklemek, listelemek ve takip etmek için temiz ve yapılandırılmış bir kod tabanıyla geliştirilmiş Python masaüstü görev yönetim uygulaması.
 
 ## Sertifikalar
 
